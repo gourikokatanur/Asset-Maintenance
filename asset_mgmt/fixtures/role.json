@@ -6,10 +6,10 @@
   "doctype": "Role",
   "home_page": null,
   "is_custom": 0,
-  "modified": "2025-09-29 18:03:19.783497",
-  "name": "Maintenance Manager",
+  "modified": "2025-09-30 10:23:32.122929",
+  "name": "Maintenance Team Supervisor",
   "restrict_to_domain": null,
-  "role_name": "Maintenance Manager",
+  "role_name": "Maintenance Team Supervisor",
   "two_factor_auth": 0
  },
  {
@@ -19,10 +19,10 @@
   "doctype": "Role",
   "home_page": null,
   "is_custom": 0,
-  "modified": "2025-09-30 10:23:32.122929",
-  "name": "Maintenance Team Supervisor",
+  "modified": "2025-10-01 23:16:58.705084",
+  "name": "Maintenance Team Member",
   "restrict_to_domain": null,
-  "role_name": "Maintenance Team Supervisor",
+  "role_name": "Maintenance Team Member",
   "two_factor_auth": 0
  }
 ]
