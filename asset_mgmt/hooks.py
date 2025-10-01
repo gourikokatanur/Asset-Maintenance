@@ -137,13 +137,11 @@ app_license = "mit"
 # ---------------
 # Hook on document methods and events
 
-# doc_events = {
-# 	"*": {
-# 		"on_update": "method",
-# 		"on_cancel": "method",
-# 		"on_trash": "method"
-# 	}
-# }
+doc_events = {
+	"Task":{
+        "on_update":["asset_mgmt.asset_management.doctype.asset_maintenance_request.asset_maintenance_request.update_request_on_task_completion"]
+    }
+}
 
 # Scheduled Tasks
 # ---------------
@@ -242,3 +240,11 @@ app_license = "mit"
 # 	"Logging DocType Name": 30  # days to retain logs
 # }
 
+fixtures=["Workflow",           {
+        "doctype": "Role",
+        "filters": [["role_name", "in", ["Maintenance Team Supervisor", "Maintenance Manager"]]]
+    },
+    {
+        "doctype": "Custom DocPerm",
+        "filters": [["role", "in", ["Maintenance Team Supervisor", "Maintenance Manager"]]]
+    }]
