@@ -240,11 +240,11 @@ doc_events = {
 # 	"Logging DocType Name": 30  # days to retain logs
 # }
 
-fixtures=["Workflow",           {
+fixtures=["Workflow",          {
         "doctype": "Role",
-        "filters": [["role_name", "in", ["Maintenance Team Supervisor", "Maintenance Manager"]]]
+        "filters": [["role_name", "in", ["Maintenance Team Supervisor", "Maintenance Team Member"]]]
     },
     {
         "doctype": "Custom DocPerm",
-        "filters": [["role", "in", ["Maintenance Team Supervisor", "Maintenance Manager"]]]
+        "filters": [["role", "in", ["Maintenance Team Supervisor", "Maintenance Team Member"]]]
     }]
