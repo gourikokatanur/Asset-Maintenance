@@ -10,7 +10,7 @@
  "idx": 0,
  "is_standard": "Yes",
  "letterhead": null,
- "modified": "2025-10-01 12:21:13.214980",
+ "modified": "2025-10-01 23:21:06.842329",
  "modified_by": "Administrator",
  "module": "Asset Management",
  "name": "Maintenance Request Based On Status",
@@ -22,6 +22,12 @@
  "roles": [
   {
    "role": "System Manager"
+  },
+  {
+   "role": "Maintenance Team Member"
+  },
+  {
+   "role": "Maintenance Team Supervisor"
   }
  ],
  "timeout": 0

@@ -13,7 +13,7 @@ frappe.ui.form.on("Asset Maintenance Request", {
         if (!frm.is_new() && frappe.user.has_role("Maintenance Team Supervisor")) {
             frm.add_custom_button(__('Create Maintenance Task'), function() {
                 frappe.call({
-                    method: "asset_mgmt.asset_management.doctype.asset_maintenance_request.asset_maintenance_request.api.create_maintenance_task",
+                    method: "asset_mgmt.asset_management.doctype.asset_maintenance_request.asset_maintenance_request.create_maintenance_task",
                     args: {
                         docname: frm.doc.name
                     },

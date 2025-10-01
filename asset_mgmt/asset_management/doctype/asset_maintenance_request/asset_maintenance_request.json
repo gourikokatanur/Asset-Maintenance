@@ -17,7 +17,7 @@
   "employee_name",
   "department",
   "priority",
-  "resolution_hours"
+  "resolution_time"
  ],
  "fields": [
   {
@@ -85,21 +85,28 @@
    "options": "Low\nMedium\nHigh\nUrgent"
   },
   {
-   "fieldname": "resolution_hours",
-   "fieldtype": "Float",
-   "label": "Resolution Hours"
-  },
-  {
    "fieldname": "maintenance_type",
    "fieldtype": "Select",
    "label": "Maintenance Type",
    "options": "Preventive\nCorrective\nEmergency"
+  },
+  {
+   "fieldname": "resolution_time",
+   "fieldtype": "Float",
+   "label": "Resolution Time(Hours)",
+   "read_only": 1
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
- "links": [],
- "modified": "2025-10-01 12:34:58.063835",
+ "links": [
+  {
+   "group": "Task",
+   "link_doctype": "Task",
+   "link_fieldname": "custom_asset_maintenance_request"
+  }
+ ],
+ "modified": "2025-10-01 23:11:42.399544",
  "modified_by": "Administrator",
  "module": "Asset Management",
  "name": "Asset Maintenance Request",

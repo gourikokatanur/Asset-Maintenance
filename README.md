@@ -1,41 +1,38 @@
-### Asset Management
+This app/module extends Frappe/ERPNext functionality to manage Asset Maintenance Requests, link them to Assets, and create related Tasks for execution.
 
-App to manage asset requests
+### Overview
 
-### Installation
+The workflow allows users to:
+Raise a Maintenance Request against an Asset.
+Review and Approve the Request (through Workflow).
+Create a Task in the Project module to assign work to a Maintenance Team.
+Track Resolution Time from the request date until task completion.
 
-You can install this app using the [bench](https://github.com/frappe/bench) CLI:
+### Doctypes & Flow
+1. Asset
+Represents a physical item (machine, vehicle, equipment, etc.) that requires maintenance.
+Standard ERPNext Asset Doctype is used.
 
-```bash
-cd $PATH_TO_YOUR_BENCH
-bench get-app $URL_OF_THIS_REPO --branch develop
-bench install-app asset_mgmt
-```
+2. Asset Maintenance Request (Custom Doctype)
+Created when an Asset requires servicing/repair.
 
-### Contributing
-
-This app uses `pre-commit` for code formatting and linting. Please [install pre-commit](https://pre-commit.com/#installation) and enable it for this repository:
-
-```bash
-cd apps/asset_mgmt
-pre-commit install
-```
-
-Pre-commit is configured to use the following tools for checking and formatting your code:
-
-- ruff
-- eslint
-- prettier
-- pyupgrade
-
-### CI
-
-This app can use GitHub Actions for CI. The following workflows are configured:
-
-- CI: Installs this app and runs unit tests on every push to `develop` branch.
-- Linters: Runs [Frappe Semgrep Rules](https://github.com/frappe/semgrep-rules) and [pip-audit](https://pypi.org/project/pip-audit/) on every pull request.
+3. Task (Project Module)
+Created automatically from an Asset Maintenance Request by clicking "Create Maintenance Task".
 
 
-### License
+### Features Implemented
 
-mit
+Create Maintenance Task Button
+Visible only after request is saved.
+Visible to role: Maintenance Team Supervisor.
+On click, creates a new Task under Project Module with links to the selected Asset and Request.
+
+Workflow Integration
+Status changes trigger workflow transitions.
+Example: Completing a Task updates the linked Maintenance Request to In Review.
+Resolution Time Calculation
+On Task completion, system calculates:
+
+## Installation
+1.bench get-app https://github.com/gourikokatanur/Asset-Maintenance.git
+2.bench --site sitenam install-app asset_mgmt
