@@ -5,6 +5,7 @@ import frappe
 from frappe.model.document import Document
 from frappe.utils import get_datetime
 from frappe.utils import now
+
 class AssetMaintenanceRequest(Document):
 	def after_insert(self):
 		if self.priority=="Urgent":
@@ -52,7 +53,7 @@ def create_maintenance_task(docname):
 
 
 
-from frappe.utils import get_datetime
+
 
 def update_request_on_task_completion(doc, method):
     if doc.status == "Completed" and doc.custom_asset_maintenance_request:
